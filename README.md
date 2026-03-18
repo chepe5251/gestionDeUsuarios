@@ -1,4 +1,4 @@
-# 📦 Sistema de Gestión de Productos
+#  Sistema de Gestión de Productos
 
 > Proyecto académico universitario desarrollado en Java puro.
 > Implementa un CRUD completo con persistencia en archivos de texto y arquitectura por capas.
